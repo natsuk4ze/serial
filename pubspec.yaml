@@ -10,7 +10,7 @@ dependencies:
   dio: ^5.11.1
   flutter:
     sdk: flutter
-  flutter_hooks: ^0.21.3+1
+  flutter_hooks: ^0.21.4
   gap: ^3.0.1
   open_file: ^4.0.0
   path_provider: ^2.1.6
